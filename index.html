@@ -2,13 +2,205 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=hanseo-cloud-portfolio.pdf" />
-  <title>Hanseo Cloud Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이한서 Cloud/DevOps Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      color: #1f2937;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 64px 24px 40px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #3730a3;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.25;
+      letter-spacing: -0.03em;
+      color: #111827;
+    }
+
+    .subtitle {
+      margin-top: 16px;
+      font-size: 17px;
+      line-height: 1.7;
+      color: #4b5563;
+    }
+
+    .info {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .info span {
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: #f3f4f6;
+      color: #374151;
+      font-size: 14px;
+    }
+
+    .actions {
+      margin-top: 32px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #111827;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #374151;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: #111827;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-secondary:hover {
+      background: #f9fafb;
+    }
+
+    .preview-title {
+      margin: 40px 0 16px;
+      font-size: 20px;
+      font-weight: 800;
+      color: #111827;
+    }
+
+    .pdf-box {
+      width: 100%;
+      height: 720px;
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #f9fafb;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 32px 16px;
+      }
+
+      .card {
+        padding: 28px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .pdf-box {
+        height: 560px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
 <body>
-  <p>
-    포트폴리오가 자동으로 열리지 않으면
-    <a href="portfolio.pdf">여기를 클릭하세요.</a>
-  </p>
+  <main class="container">
+    <section class="card">
+      <div class="badge">Cloud / DevOps Portfolio</div>
+
+      <h1>이한서 포트폴리오</h1>
+
+      <p class="subtitle">
+        클라우드 인프라, Kubernetes, GitOps, 모니터링, DR, FinOps 프로젝트 경험을 정리한 포트폴리오입니다.
+        아래 버튼을 통해 PDF를 바로 확인하실 수 있습니다.
+      </p>
+
+      <div class="info">
+        <span>Kubernetes</span>
+        <span>Terraform</span>
+        <span>Argo CD</span>
+        <span>Prometheus / Grafana</span>
+        <span>DR / FinOps</span>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="portfolio.pdf" target="_blank">
+          PDF 새 창으로 보기
+        </a>
+        <a class="btn btn-secondary" href="portfolio.pdf" download>
+          PDF 다운로드
+        </a>
+      </div>
+    </section>
+
+    <h2 class="preview-title">Portfolio Preview</h2>
+
+    <section class="pdf-box">
+      <iframe src="portfolio.pdf"></iframe>
+    </section>
+
+    <p class="footer">
+      © Hanseo Lee. Cloud / DevOps Portfolio.
+    </p>
+  </main>
 </body>
 </html>
